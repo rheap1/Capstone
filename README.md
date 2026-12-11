@@ -1,4 +1,0 @@
-# Capstone
-# test
-
-# hdawoadhoa
